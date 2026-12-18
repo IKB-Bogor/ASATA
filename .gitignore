@@ -424,3 +424,13 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Local Claude Code / MCP workspace files (not part of the project)
+.claude/
+.mcp.json
+GptImageFlare_History.json
+
+# Only the encrypted web presentation (docs/) is published; everything else stays local
+/*
+!/.gitignore
+!/docs/
